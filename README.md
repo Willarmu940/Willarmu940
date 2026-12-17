@@ -29,7 +29,7 @@ He participado en proyectos web, móviles y de escritorio con APIs REST, bases d
 - **Tecnologías:** Python, FastAPI, React, Vite, YOLOv8, OpenCV, ByteTrack
 
 **[Pausa](https://github.com/Willarmu940/Sistema-AntiScrolling-_-pausa-android-)**: aplicación Android que ayuda a moderar el uso del celular y a reducir el scroll infinito.
-- **Mi aporte: ** desarrollo de la aplicación.
+- **Mi aporte:** desarrollo de la aplicación.
 - **Tecnologías:** Kotlin, Android
 
 **[Tienda Genérica](https://github.com/warevalom-sys/Tienda_Generica)**: backend REST para la gestión de operaciones comerciales de una tienda.
