@@ -37,7 +37,7 @@ He participado en proyectos web, móviles y de escritorio con APIs REST, bases d
 - **Tecnologías:** Java, Spring Boot, Spring Data JPA, MySQL, Maven
 
 ## Datos y Machine Learning
-
+**Aclaración:** Los repositorios de warevalom-sys son proyectos de mi cuenta universitaria respectivamente.
 | Proyecto | Descripción | Contexto |
 |---|---|---|
 | [**Data Analytics ML Challenge**](https://github.com/warevalom-sys/data-analytics-ml-challenge) | Análisis exploratorio de modelos de Machine Learning e inteligencia artificial orientados a la toma de decisiones. | Taller universitario individual |
