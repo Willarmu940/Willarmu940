@@ -37,7 +37,7 @@ He participado en proyectos web, móviles y de escritorio con APIs REST, bases d
 - **Tecnologías:** Java, Spring Boot, Spring Data JPA, MySQL, Maven
 
 ## Datos y Machine Learning
-**Aclaración:** los repositorios de `warevalom-sys` están en mi cuenta universitaria.
+**Aclaración:** los repositorios de `warevalom-sys` son de mi cuenta universitaria.
 
 | Proyecto | Descripción | Contexto |
 |---|---|---|
