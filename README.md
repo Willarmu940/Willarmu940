@@ -6,7 +6,7 @@
 
 Estudiante de Ingeniería de Sistemas · Universidad Central · Bogotá, Colombia
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:willarmu940@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=willarmu940@gmail.com&su=Contacto%20desde%20GitHub)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-stevan-arevalo-murcia-964182360)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Willarmu940)
 
@@ -29,7 +29,7 @@ He participado en proyectos web, móviles y de escritorio con APIs REST, bases d
 - **Tecnologías:** Python, FastAPI, React, Vite, YOLOv8, OpenCV, ByteTrack
 
 **[Pausa](https://github.com/Willarmu940/Sistema-AntiScrolling-_-pausa-android-)**: aplicación Android que ayuda a moderar el uso del celular y a reducir el scroll infinito.
-- **Mi aporte:** desarrollo completo de la aplicación. Proyecto grupal de cuatro integrantes; el resto del equipo se encargó de la documentación y del análisis de mercado.
+- **Mi aporte: ** desarrollo de la aplicación.
 - **Tecnologías:** Kotlin, Android
 
 **[Tienda Genérica](https://github.com/warevalom-sys/Tienda_Generica)**: backend REST para la gestión de operaciones comerciales de una tienda.
